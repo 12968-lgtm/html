@@ -1,11 +1,12 @@
+<!DOCTYPE html>
 <html>
-  <head>
+<head>
     <meta charset="utf-8">
     <title>การเชื่อมโยงเว็บเพจภายในเว็บไซต์</title>
-  </head>
-  <body>
+</head>
+<body>
     แบบฝึกหัดเรื่องการจัดเว็บเพจ<br>
-    <a href="3.5 เจษฎา.html"target="_blank>กิจกรรมที่ 3.5</a><br>
+     <a href="3.5 เจษฎา.html"target="_blank>กิจกรรมที่ 3.5</a><br>
     <a href="3.6 เจษฎา.html"target="_blank>กิจกรรมที่ 3.6</a><br>
     <a href="4.13 เจษฎา.html"target="_blank>กิจกรรมที่ 4.13</a><br>
     <a href="4.14 เจษฎา.html"target="_blank>กิจกรรมที่ 4.14</a><br>
